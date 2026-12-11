@@ -1,0 +1,362 @@
+[
+  {
+    "roll_no": "24ECE001",
+    "name": "Teja Sharma",
+    "department": "ECE",
+    "year": 2,
+    "marks": 0.0,
+    "attendance": 0.0,
+    "email": "teja1@college.edu"
+  },
+  {
+    "roll_no": "24EEE002",
+    "name": "Ravi Sharma",
+    "department": "EEE",
+    "year": 3,
+    "marks": 100.0,
+    "attendance": 100.0,
+    "email": "ravi2@college.edu"
+  },
+  {
+    "roll_no": "24MECH003",
+    "name": "Charan Goud",
+    "department": "MECH",
+    "year": 1,
+    "marks": 40.0,
+    "attendance": 75.0,
+    "email": "charan3@college.edu"
+  },
+  {
+    "roll_no": "24CIVIL004",
+    "name": "Pooja Goud",
+    "department": "CIVIL",
+    "year": 3,
+    "marks": 39.9,
+    "attendance": 74.9,
+    "email": "pooja4@college.edu"
+  },
+  {
+    "roll_no": "24IT005",
+    "name": "Rahul Sharma",
+    "department": "IT",
+    "year": 3,
+    "marks": 95.1,
+    "attendance": 63.0,
+    "email": "rahul5@college.edu"
+  },
+  {
+    "roll_no": "24AIDS006",
+    "name": "Harika Reddy",
+    "department": "AIDS",
+    "year": 2,
+    "marks": 48.1,
+    "attendance": 95.8,
+    "email": "harika6@college.edu"
+  },
+  {
+    "roll_no": "24CSE007",
+    "name": "Ravi Naidu",
+    "department": "CSE",
+    "year": 1,
+    "marks": 43.0,
+    "attendance": 83.9,
+    "email": "ravi7@college.edu"
+  },
+  {
+    "roll_no": "24ECE008",
+    "name": "Priya Goud",
+    "department": "ECE",
+    "year": 3,
+    "marks": 44.4,
+    "attendance": 89.7,
+    "email": "priya8@college.edu"
+  },
+  {
+    "roll_no": "24EEE009",
+    "name": "Kiran Kumar",
+    "department": "EEE",
+    "year": 4,
+    "marks": 82.3,
+    "attendance": 86.1,
+    "email": "kiran9@college.edu"
+  },
+  {
+    "roll_no": "24MECH010",
+    "name": "Vamsi Goud",
+    "department": "MECH",
+    "year": 2,
+    "marks": 73.9,
+    "attendance": 99.0,
+    "email": "vamsi10@college.edu"
+  },
+  {
+    "roll_no": "24CIVIL011",
+    "name": "Priya Goud",
+    "department": "CIVIL",
+    "year": 3,
+    "marks": 97.8,
+    "attendance": 90.6,
+    "email": "priya11@college.edu"
+  },
+  {
+    "roll_no": "24IT012",
+    "name": "Swathi Rao",
+    "department": "IT",
+    "year": 1,
+    "marks": 71.1,
+    "attendance": 70.4,
+    "email": "swathi12@college.edu"
+  },
+  {
+    "roll_no": "24AIDS013",
+    "name": "Swathi Rao",
+    "department": "AIDS",
+    "year": 4,
+    "marks": 40.1,
+    "attendance": 72.2,
+    "email": "swathi13@college.edu"
+  },
+  {
+    "roll_no": "24CSE014",
+    "name": "Ravi Goud",
+    "department": "CSE",
+    "year": 3,
+    "marks": 85.7,
+    "attendance": 70.0,
+    "email": "ravi14@college.edu"
+  },
+  {
+    "roll_no": "24ECE015",
+    "name": "Sneha Patel",
+    "department": "ECE",
+    "year": 3,
+    "marks": 88.8,
+    "attendance": 70.0,
+    "email": "sneha15@college.edu"
+  },
+  {
+    "roll_no": "24EEE016",
+    "name": "Harika Reddy",
+    "department": "EEE",
+    "year": 1,
+    "marks": 88.6,
+    "attendance": 88.1,
+    "email": "harika16@college.edu"
+  },
+  {
+    "roll_no": "24MECH017",
+    "name": "Charan Goud",
+    "department": "MECH",
+    "year": 1,
+    "marks": 27.7,
+    "attendance": 99.6,
+    "email": "charan17@college.edu"
+  },
+  {
+    "roll_no": "24CIVIL018",
+    "name": "Lavanya Patel",
+    "department": "CIVIL",
+    "year": 4,
+    "marks": 67.1,
+    "attendance": 76.4,
+    "email": "lavanya18@college.edu"
+  },
+  {
+    "roll_no": "24IT019",
+    "name": "Teja Rao",
+    "department": "IT",
+    "year": 3,
+    "marks": 47.1,
+    "attendance": 71.8,
+    "email": "teja19@college.edu"
+  },
+  {
+    "roll_no": "24AIDS020",
+    "name": "Vamsi Kumar",
+    "department": "AIDS",
+    "year": 1,
+    "marks": 91.5,
+    "attendance": 97.0,
+    "email": "vamsi20@college.edu"
+  },
+  {
+    "roll_no": "24CSE021",
+    "name": "Aarav Patel",
+    "department": "CSE",
+    "year": 4,
+    "marks": 71.2,
+    "attendance": 96.2,
+    "email": "aarav21@college.edu"
+  },
+  {
+    "roll_no": "24ECE022",
+    "name": "Rahul Goud",
+    "department": "ECE",
+    "year": 4,
+    "marks": 74.5,
+    "attendance": 74.9,
+    "email": "rahul22@college.edu"
+  },
+  {
+    "roll_no": "24EEE023",
+    "name": "Aarav Patel",
+    "department": "EEE",
+    "year": 1,
+    "marks": 60.1,
+    "attendance": 91.7,
+    "email": "aarav23@college.edu"
+  },
+  {
+    "roll_no": "24MECH024",
+    "name": "Sneha Rao",
+    "department": "MECH",
+    "year": 2,
+    "marks": 63.7,
+    "attendance": 96.0,
+    "email": "sneha24@college.edu"
+  },
+  {
+    "roll_no": "24CIVIL025",
+    "name": "Kiran Goud",
+    "department": "CIVIL",
+    "year": 2,
+    "marks": 37.8,
+    "attendance": 61.9,
+    "email": "kiran25@college.edu"
+  },
+  {
+    "roll_no": "24IT026",
+    "name": "Ravi Reddy",
+    "department": "IT",
+    "year": 2,
+    "marks": 93.2,
+    "attendance": 82.3,
+    "email": "ravi26@college.edu"
+  },
+  {
+    "roll_no": "24AIDS027",
+    "name": "Pooja Reddy",
+    "department": "AIDS",
+    "year": 2,
+    "marks": 91.2,
+    "attendance": 91.8,
+    "email": "pooja27@college.edu"
+  },
+  {
+    "roll_no": "24CSE028",
+    "name": "Anil Sharma",
+    "department": "CSE",
+    "year": 1,
+    "marks": 35.3,
+    "attendance": 80.2,
+    "email": "anil28@college.edu"
+  },
+  {
+    "roll_no": "24ECE029",
+    "name": "Ravi Goud",
+    "department": "ECE",
+    "year": 3,
+    "marks": 43.6,
+    "attendance": 86.2,
+    "email": "ravi29@college.edu"
+  },
+  {
+    "roll_no": "24EEE030",
+    "name": "Charan Goud",
+    "department": "EEE",
+    "year": 4,
+    "marks": 55.0,
+    "attendance": 99.6,
+    "email": "charan30@college.edu"
+  },
+  {
+    "roll_no": "24MECH031",
+    "name": "Priya Varma",
+    "department": "MECH",
+    "year": 1,
+    "marks": 38.9,
+    "attendance": 66.1,
+    "email": "priya31@college.edu"
+  },
+  {
+    "roll_no": "24CIVIL032",
+    "name": "Priya Goud",
+    "department": "CIVIL",
+    "year": 3,
+    "marks": 45.6,
+    "attendance": 94.8,
+    "email": "priya32@college.edu"
+  },
+  {
+    "roll_no": "24IT033",
+    "name": "Meena Sharma",
+    "department": "IT",
+    "year": 2,
+    "marks": 32.3,
+    "attendance": 99.4,
+    "email": "meena33@college.edu"
+  },
+  {
+    "roll_no": "24AIDS034",
+    "name": "Keerthi Rao",
+    "department": "AIDS",
+    "year": 3,
+    "marks": 58.7,
+    "attendance": 67.5,
+    "email": "keerthi34@college.edu"
+  },
+  {
+    "roll_no": "24CSE035",
+    "name": "Teja Goud",
+    "department": "CSE",
+    "year": 3,
+    "marks": 97.4,
+    "attendance": 78.2,
+    "email": "teja35@college.edu"
+  },
+  {
+    "roll_no": "24ECE036",
+    "name": "Priya Reddy",
+    "department": "ECE",
+    "year": 2,
+    "marks": 37.3,
+    "attendance": 67.6,
+    "email": "priya36@college.edu"
+  },
+  {
+    "roll_no": "24EEE037",
+    "name": "Meena Reddy",
+    "department": "EEE",
+    "year": 2,
+    "marks": 45.2,
+    "attendance": 79.0,
+    "email": "meena37@college.edu"
+  },
+  {
+    "roll_no": "24MECH038",
+    "name": "Keerthi Rao",
+    "department": "MECH",
+    "year": 3,
+    "marks": 44.3,
+    "attendance": 71.7,
+    "email": "keerthi38@college.edu"
+  },
+  {
+    "roll_no": "24CIVIL039",
+    "name": "Pooja Naidu",
+    "department": "CIVIL",
+    "year": 1,
+    "marks": 42.7,
+    "attendance": 85.3,
+    "email": "pooja39@college.edu"
+  },
+  {
+    "roll_no": "24IT040",
+    "name": "Arjun Naidu",
+    "department": "IT",
+    "year": 2,
+    "marks": 51.6,
+    "attendance": 69.1,
+    "email": "arjun40@college.edu"
+  }
+]
